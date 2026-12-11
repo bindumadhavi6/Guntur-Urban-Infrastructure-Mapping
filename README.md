@@ -51,4 +51,4 @@ The project includes a QGIS project file, spatial datasets, screenshots, and an 
 GIS Mapping Portfolio Project
 ## 🗺️ Project Map Preview
 
-![Guntur Urban Infrastructure Map](map_screenshot.png)
+![Guntur Urban Infrastructure Map](map_screenshot..png)
